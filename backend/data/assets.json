@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1728905322961,
+    "name": "Indopudtama",
+    "price": 1500,
+    "expectedReturn": 12
+  },
+  {
+    "id": 1728905350111,
+    "name": "Obligasi Kominfa",
+    "price": 1000,
+    "expectedReturn": 7
+  },
+  {
+    "id": 1728905373303,
+    "name": "Reksadana si AA",
+    "price": 1200,
+    "expectedReturn": 9
+  },
+  {
+    "id": 1760437538070,
+    "name": "Saham Max Company",
+    "price": 2000,
+    "expectedReturn": 20
+  },
+  {
+    "id": 1760437538071,
+    "name": "Properti Komersial Nabil",
+    "price": 5000,
+    "expectedReturn": 15
+  },
+  {
+    "id": 1760437538072,
+    "name": "Startup Tech",
+    "price": 3000,
+    "expectedReturn": 25
+  },
+  {
+    "id": 1760437538073,
+    "name": "Reksa Dana Syariah F",
+    "price": 800,
+    "expectedReturn": 6
+  },
+  {
+    "id": 1760437538074,
+    "name": "Obligasi Korporasi G",
+    "price": 1800,
+    "expectedReturn": 8
+  },
+  {
+    "id": 1760437538075,
+    "name": "Blue Chip Gacor",
+    "price": 2500,
+    "expectedReturn": 18
+  },
+  {
+    "id": 1760437538076,
+    "name": "BBCB",
+    "price": 1200,
+    "expectedReturn": 10
+  },
+  {
+    "id": 1760957333994,
+    "name": "Kaepci Company",
+    "price": 2000,
+    "expectedReturn": 5
+  }
+]
